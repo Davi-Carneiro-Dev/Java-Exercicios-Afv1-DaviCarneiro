@@ -28,7 +28,6 @@ public class Main {
             System.out.print("Digite o salário bruto: ");
             f.setSalarioBruto(sc.nextDouble());
 
-            // mostrar contracheque
             f.exibirContracheque();
 
             System.out.print("\nDeseja cadastrar outro funcionário? (1-Sim / 0-Não): ");

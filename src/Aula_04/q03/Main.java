@@ -25,7 +25,6 @@ public class Main {
             sc.nextLine();
 
             switch (opcao) {
-
                 case 1:
                     System.out.print("Nome do produto: ");
                     p.setNome(sc.nextLine());
@@ -36,19 +35,15 @@ public class Main {
                     System.out.print("Quantidade: ");
                     p.setQuantidade(sc.nextInt());
                     break;
-
                 case 2:
                     p.exibirDetalhes();
                     break;
-
                 case 3:
                     System.out.println("Valor total em estoque: "+p.calcularValorTotal());
                     break;
-
                 case 4:
                     System.out.println("Encerrando...");
                     break;
-
                 default:
                     System.out.println("Opção inválida!");
             }

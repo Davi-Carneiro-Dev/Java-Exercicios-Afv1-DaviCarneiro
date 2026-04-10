@@ -30,7 +30,7 @@ public class Main {
 
         double media = soma / contador;
 
-        System.out.println("\nMédia das notas: " + media);
+        System.out.println("\nMédia das notas: "+media);
         System.out.println("Obrigado por usar o programa!");
 
         sc.close();

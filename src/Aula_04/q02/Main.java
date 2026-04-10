@@ -44,37 +44,30 @@ public class Main {
             opcao = sc.nextInt();
 
             switch (opcao) {
-
                 case 1:
                     conta1.consultarSaldo();
                     break;
-
                 case 2:
                     System.out.print("Valor para depósito: ");
                     double dep = sc.nextDouble();
                     conta1.depositar(dep);
                     break;
-
                 case 3:
                     System.out.print("Valor para saque: ");
                     double saque = sc.nextDouble();
                     conta1.sacar(saque);
                     break;
-
                 case 4:
                     System.out.print("Valor para transferir: ");
                     double valor = sc.nextDouble();
                     conta1.transferir(conta2, valor);
                     break;
-
                 case 0:
                     System.out.println("Encerrando...");
                     break;
-
                 default:
                     System.out.println("Opção inválida!");
             }
-
         } while (opcao != 0);
         sc.close();
     }
